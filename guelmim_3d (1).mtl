@@ -1,0 +1,107 @@
+# Guelmim 3D - materials
+
+newmtl terrain
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+Ns 8
+d 1.0
+illum 2
+map_Kd guelmim_satellite_z16.jpg
+
+newmtl roof
+Ka 0.1 0.1 0.1
+Kd 1 1 1
+Ks 0.05 0.05 0.05
+Ns 30
+d 1.0
+illum 2
+map_Kd roof_atlas_4tiles.png
+
+newmtl roof_osm
+Ka 0.1 0.1 0.1
+Kd 0.62 0.6 0.56
+Ks 0.05 0.05 0.05
+Ns 30
+d 1.0
+illum 2
+
+newmtl wall
+Ka 0.1 0.1 0.1
+Kd 0.8 0.72 0.6
+Ks 0.05 0.05 0.05
+Ns 12
+d 1.0
+illum 2
+
+newmtl water
+Ka 0.1 0.1 0.1
+Kd 0.22 0.35 0.36
+Ks 0.05 0.05 0.05
+Ns 180
+d 1.0
+illum 2
+
+newmtl green
+Ka 0.1 0.1 0.1
+Kd 0.3 0.38 0.2
+Ks 0.05 0.05 0.05
+Ns 6
+d 1.0
+illum 2
+
+newmtl sand
+Ka 0.1 0.1 0.1
+Kd 0.74 0.6 0.4
+Ks 0.05 0.05 0.05
+Ns 6
+d 1.0
+illum 2
+
+newmtl urban_ground
+Ka 0.1 0.1 0.1
+Kd 0.58 0.55 0.48
+Ks 0.05 0.05 0.05
+Ns 6
+d 1.0
+illum 2
+
+newmtl asphalt
+Ka 0.1 0.1 0.1
+Kd 0.3 0.3 0.31
+Ks 0.05 0.05 0.05
+Ns 40
+d 1.0
+illum 2
+
+newmtl road_major
+Ka 0.1 0.1 0.1
+Kd 0.26 0.26 0.27
+Ks 0.05 0.05 0.05
+Ns 60
+d 1.0
+illum 2
+
+newmtl road_minor
+Ka 0.1 0.1 0.1
+Kd 0.34 0.33 0.32
+Ks 0.05 0.05 0.05
+Ns 40
+d 1.0
+illum 2
+
+newmtl road_track
+Ka 0.1 0.1 0.1
+Kd 0.52 0.46 0.36
+Ks 0.05 0.05 0.05
+Ns 8
+d 1.0
+illum 2
+
+newmtl palm
+Ka 0.1 0.1 0.1
+Kd 0.22 0.33 0.14
+Ks 0.05 0.05 0.05
+Ns 6
+d 1.0
+illum 2
